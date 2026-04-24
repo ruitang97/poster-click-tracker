@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>英语阅读课程资料下载</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="hero">
+        <p class="eyebrow">English Reading Course</p>
+        <h1>课程资料下载页</h1>
+        <p class="intro">
+          只要被试从问卷中点击这个页面链接进入这里，系统就会记录 1 次有效点击。之后他们也可以继续在线查看或下载课程海报。
+        </p>
+        <div class="actions">
+          <a class="button primary" href="/download">下载海报 PDF</a>
+          <a class="button secondary" href="/poster" target="_blank" rel="noreferrer">在线查看 PDF</a>
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="card-head">
+          <h2>海报预览</h2>
+          <span>文件名：英语阅读课程海报.pdf</span>
+        </div>
+        <div class="poster-frame">
+          <object data="/poster" type="application/pdf">
+            <p>
+              当前浏览器无法直接预览 PDF，请点击
+              <a href="/download">这里下载文件</a>。
+            </p>
+          </object>
+        </div>
+      </section>
+
+      <section class="note">
+        <h3>统计说明</h3>
+        <p>系统主要统计的是访问首页 <code>/</code> 的次数，也就是被试点击问卷里的网页链接并进入页面的次数。</p>
+        <p>你之后可以打开 <code>/api/stats</code> 查看累计点击次数；如果你也想保留下载行为，接口里仍会返回下载记录。</p>
+      </section>
+    </main>
+  </body>
+</html>
